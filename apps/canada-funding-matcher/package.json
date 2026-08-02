@@ -3,6 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "description": "AI app that matches applicants to Canadian government policy funding programs and drafts proposals using patterns learned from historical successful cases.",
+  "engines": {
+    "node": "20"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",

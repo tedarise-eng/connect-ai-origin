@@ -50,6 +50,33 @@ components/
   ProposalResult.tsx
 ```
 
+## Firebase App Hosting 배포
+
+이 저장소는 모노레포이므로(앱이 `apps/canada-funding-matcher`에 위치), Firebase 콘솔에서
+GitHub 저장소를 연결할 때 **Root directory**를 `apps/canada-funding-matcher`로 지정해야 합니다.
+`apphosting.yaml`이 이미 이 폴더에 포함되어 있어 별도 설정 파일 작성은 필요 없습니다.
+
+1. **Firebase 프로젝트 생성**: [Firebase 콘솔](https://console.firebase.google.com/) →
+   "프로젝트 추가" → 새 프로젝트 이름 입력(예: `canada-funding-matcher`) → 생성 완료까지 대기.
+   (App Hosting은 Blaze 요금제가 필요합니다. 프로젝트 생성 시 또는 App Hosting 설정 중
+   업그레이드 안내가 뜹니다.)
+2. **App Hosting 시작**: 왼쪽 메뉴 `빌드` → `App Hosting` → "시작하기".
+3. **GitHub 저장소 연결**: "GitHub와 연결"을 눌러 `tedarise-eng/connect-ai-origin` 저장소에 대한
+   접근 권한을 승인합니다(GitHub 로그인 및 Firebase GitHub App 설치/권한 승인 필요).
+4. **백엔드 생성 시 다음과 같이 설정**:
+   - Repository: `tedarise-eng/connect-ai-origin`
+   - Branch: `claude/canada-policy-funding-ai-app-li0z8q` (또는 병합 후 `main`)
+   - **Root directory: `apps/canada-funding-matcher`** ← 반드시 지정
+   - Backend ID: 원하는 이름 (예: `canada-funding-matcher`)
+5. **Rollout 정책**: "저장소에 push할 때마다 자동 배포"를 선택하면 이후 해당 브랜치에 push할
+   때마다 자동으로 재배포됩니다.
+6. **환경 변수/시크릿 설정**: 최초 배포 시 `apphosting.yaml`에 정의된 `ANTHROPIC_API_KEY`
+   시크릿이 아직 없다는 안내가 뜹니다. Firebase 콘솔의 "환경 변수" 탭에서 값을 입력하면
+   Cloud Secret Manager에 자동 생성·연결됩니다. (CLI로 직접 만들려면:
+   `firebase apphosting:secrets:set ANTHROPIC_API_KEY --project <프로젝트ID>`)
+7. **배포 확인**: 생성 후 첫 빌드가 자동 시작됩니다. 완료되면 콘솔에 표시되는
+   `https://<backend-id>--<project-id>.<region>.hosted.app` 형태의 URL로 접속할 수 있습니다.
+
 ## 주의사항
 
 - 프로그램 데이터(`data/programs.json`)의 지원 금액·요건은 일반적으로 알려진 정보를 바탕으로

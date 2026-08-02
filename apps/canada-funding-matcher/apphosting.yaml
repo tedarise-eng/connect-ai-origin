@@ -1,0 +1,20 @@
+# Firebase App Hosting backend configuration.
+# See https://firebase.google.com/docs/app-hosting/configure
+
+runConfig:
+  minInstances: 0
+  maxInstances: 1
+
+env:
+  # Grant runtime access to the Anthropic API key stored in Cloud Secret
+  # Manager. Create the secret once (name must match) and Firebase will
+  # prompt to grant the App Hosting backend access to it on first deploy:
+  #   firebase apphosting:secrets:set ANTHROPIC_API_KEY
+  - variable: ANTHROPIC_API_KEY
+    secret: ANTHROPIC_API_KEY
+
+  - variable: ANTHROPIC_MODEL
+    value: claude-sonnet-4-5-20250929
+    availability:
+      - BUILD
+      - RUNTIME

@@ -1,0 +1,203 @@
+[
+  {
+    "id": "nrc-irap",
+    "name": "NRC IRAP (Industrial Research Assistance Program)",
+    "nameKo": "NRC IRAP (산업연구지원프로그램)",
+    "agency": "National Research Council Canada (NRC-CNRC)",
+    "type": "grant",
+    "description": "Non-repayable contributions plus dedicated advisory support (Industrial Technology Advisors) for Canadian SMEs conducting technology innovation and R&D projects.",
+    "fundingRange": { "min": 50000, "max": 10000000, "currency": "CAD", "note": "Typical project contributions range widely; larger awards require staged review." },
+    "eligibility": [
+      "Incorporated, for-profit Canadian SME",
+      "500 or fewer full-time employees",
+      "Aiming to grow through technology innovation and commercialization",
+      "Sufficient financial and managerial capacity to complete the project"
+    ],
+    "sectors": ["technology", "manufacturing", "software", "ai", "cleantech", "life-sciences", "hardware"],
+    "stage": ["startup", "sme", "scaleup"],
+    "province": ["national"],
+    "keywords": ["r&d", "research and development", "product development", "innovation", "technology advisor", "prototype", "commercialization"],
+    "applicationUrl": "https://nrc.canada.ca/en/support-technology-innovation",
+    "notes": "First step is typically an eligibility conversation with a regional Industrial Technology Advisor (ITA); verify current funding caps before applying."
+  },
+  {
+    "id": "sred",
+    "name": "SR&ED Tax Incentive Program (Scientific Research & Experimental Development)",
+    "nameKo": "SR&ED 연구개발 세액공제 프로그램",
+    "agency": "Canada Revenue Agency (CRA)",
+    "type": "tax_credit",
+    "description": "Refundable and non-refundable federal tax credits (plus matching provincial credits) for eligible R&D expenditures, including wages, materials, and some overhead tied to experimental development or scientific research carried out in Canada.",
+    "fundingRange": { "min": 10000, "max": 5000000, "currency": "CAD", "note": "Canadian-controlled private corporations (CCPCs) can receive an enhanced 35% refundable credit on qualifying expenditures up to an annual expenditure limit; other claimants receive a 15% non-refundable credit." },
+    "eligibility": [
+      "Corporation, individual, trust, or partnership carrying out eligible R&D work in Canada",
+      "Work must resolve scientific or technological uncertainty via systematic investigation",
+      "Detailed technical narrative and cost tracking required at filing"
+    ],
+    "sectors": ["technology", "manufacturing", "software", "ai", "cleantech", "life-sciences", "hardware", "agriculture"],
+    "stage": ["startup", "sme", "scaleup", "any"],
+    "province": ["national"],
+    "keywords": ["tax credit", "r&d", "experimental development", "technical uncertainty", "wages", "refundable credit"],
+    "applicationUrl": "https://www.canada.ca/en/revenue-agency/services/scientific-research-experimental-development-tax-incentive-program.html",
+    "notes": "Filed annually with corporate tax return (form T661); strong technical narrative describing uncertainty and systematic investigation is the main determinant of approval."
+  },
+  {
+    "id": "canexport-sme",
+    "name": "CanExport SME",
+    "nameKo": "CanExport SME (중소기업 수출지원)",
+    "agency": "Global Affairs Canada",
+    "type": "grant",
+    "description": "Cost-shared (matching) funding to help small and medium businesses develop new export markets and opportunities outside Canada, covering activities such as market research, trade shows, and business travel.",
+    "fundingRange": { "min": 10000, "max": 50000, "currency": "CAD", "note": "Reimburses up to 50% of eligible international business development costs." },
+    "eligibility": [
+      "Registered, for-profit Canadian SME with fewer than 500 full-time employees",
+      "Annual revenue between roughly $100,000 and $100 million",
+      "Targeting a new export market or new opportunity in an existing market"
+    ],
+    "sectors": ["export", "manufacturing", "technology", "software", "consumer-goods", "agriculture"],
+    "stage": ["sme", "scaleup"],
+    "province": ["national"],
+    "keywords": ["export", "international market", "trade show", "market entry", "business development travel"],
+    "applicationUrl": "https://www.tradecommissioner.gc.ca/funding-financement/canexport/sme-pme/index.aspx",
+    "notes": "Requires a defined target market and itemized budget of eligible activities before applying."
+  },
+  {
+    "id": "cdap",
+    "name": "Canada Digital Adoption Program (CDAP)",
+    "nameKo": "캐나다 디지털 도입 프로그램 (CDAP)",
+    "agency": "Innovation, Science and Economic Development Canada (ISED)",
+    "type": "grant_and_loan",
+    "description": "Grants to develop a digital adoption plan plus access to zero-interest financing (via BDC) to implement e-commerce and digital technology projects, including support to hire a digital advisor.",
+    "fundingRange": { "min": 2400, "max": 100000, "currency": "CAD", "note": "Grow Your Business Online micro-grant, or Boost Your Business Technology grant to cover advisory costs, followed by BDC financing." },
+    "eligibility": [
+      "Canadian owned-and-operated for-profit SME",
+      "1 or more employees (varies by stream)",
+      "Generating revenue in Canada"
+    ],
+    "sectors": ["retail", "technology", "manufacturing", "software", "services", "e-commerce"],
+    "stage": ["startup", "sme"],
+    "province": ["national"],
+    "keywords": ["digital adoption", "e-commerce", "digital transformation", "digital advisor", "technology upgrade"],
+    "applicationUrl": "https://ised-isde.canada.ca/site/canada-digital-adoption-program/en",
+    "notes": "Program streams and intake status have changed over time; confirm current availability before relying on this."
+  },
+  {
+    "id": "sif",
+    "name": "Strategic Innovation Fund (SIF)",
+    "nameKo": "전략혁신기금 (SIF)",
+    "agency": "Innovation, Science and Economic Development Canada (ISED)",
+    "type": "contribution",
+    "description": "Large-scale repayable and non-repayable contributions for high-impact R&D, technology demonstration, industrial/technology transformation, and large-firm collaboration projects.",
+    "fundingRange": { "min": 10000000, "max": 100000000, "currency": "CAD", "note": "Generally targets projects with total costs above $10 million; smaller streams exist for some sectors." },
+    "eligibility": [
+      "Incorporated business operating in Canada (large-scale projects; consortia common)",
+      "Project must demonstrate significant economic, innovation, or public benefit to Canada",
+      "Strong financial capacity and project governance"
+    ],
+    "sectors": ["technology", "manufacturing", "ai", "cleantech", "life-sciences", "automotive", "aerospace"],
+    "stage": ["scaleup", "enterprise"],
+    "province": ["national"],
+    "keywords": ["large scale", "technology demonstration", "industrial transformation", "national economic benefit"],
+    "applicationUrl": "https://ised-isde.canada.ca/site/strategic-innovation-fund/en",
+    "notes": "Best suited for later-stage scale-ups or large firms; not typically appropriate for early-stage startups."
+  },
+  {
+    "id": "sdtc",
+    "name": "Sustainable Development Technology Canada (SDTC)",
+    "nameKo": "지속가능발전기술캐나다 (SDTC)",
+    "agency": "Sustainable Development Technology Canada",
+    "type": "contribution",
+    "description": "Funding for late-stage development and pre-commercial demonstration of clean technologies that reduce greenhouse gas, clean air, water, or soil impacts.",
+    "fundingRange": { "min": 500000, "max": 8000000, "currency": "CAD", "note": "Typically covers up to a third of eligible project costs, matched by other funders." },
+    "eligibility": [
+      "Canadian company developing a clean technology solution",
+      "Technology at pre-commercial or late development / demonstration stage",
+      "Clear environmental and economic benefit case with measurable metrics"
+    ],
+    "sectors": ["cleantech", "energy", "manufacturing", "agriculture", "water"],
+    "stage": ["scaleup", "sme"],
+    "province": ["national"],
+    "keywords": ["cleantech", "greenhouse gas", "demonstration project", "environmental benefit", "climate"],
+    "applicationUrl": "https://www.sdtc.ca/en/",
+    "notes": "Requires a consortium of funding partners and detailed environmental impact quantification."
+  },
+  {
+    "id": "mitacs-accelerate",
+    "name": "Mitacs Accelerate",
+    "nameKo": "Mitacs 액셀러레이트",
+    "agency": "Mitacs",
+    "type": "grant",
+    "description": "Funds industry-academia research partnerships by placing graduate students or postdocs on company R&D projects, with Mitacs and the company cost-sharing the stipend.",
+    "fundingRange": { "min": 15000, "max": 15000, "currency": "CAD", "note": "Approximately $15,000 per 4-6 month research unit; a project can involve multiple units." },
+    "eligibility": [
+      "For-profit or not-for-profit organization with a defined R&D problem",
+      "Partnership with a Canadian post-secondary academic supervisor",
+      "Contribution of roughly half the project cost (cash or in-kind)"
+    ],
+    "sectors": ["technology", "ai", "software", "life-sciences", "manufacturing", "cleantech"],
+    "stage": ["startup", "sme", "scaleup"],
+    "province": ["national"],
+    "keywords": ["academic partnership", "graduate research", "internship", "applied research", "talent"],
+    "applicationUrl": "https://www.mitacs.ca/en/programs/accelerate",
+    "notes": "Good fit when a company needs applied research talent rather than direct capital; requires an academic co-applicant."
+  },
+  {
+    "id": "bdc-tech-financing",
+    "name": "BDC Technology & Innovation Financing",
+    "nameKo": "BDC 기술혁신 금융지원",
+    "agency": "Business Development Bank of Canada (BDC)",
+    "type": "loan",
+    "description": "Flexible term loans and growth capital for technology companies, including working capital, market expansion, and R&D-adjacent financing, often structured with limited or no equity dilution.",
+    "fundingRange": { "min": 100000, "max": 5000000, "currency": "CAD", "note": "Loan size and terms vary by company stage and revenue." },
+    "eligibility": [
+      "Canadian technology company generating revenue or with strong growth traction",
+      "Viable business plan and repayment capacity",
+      "Not restricted to a specific sector but favors scalable technology businesses"
+    ],
+    "sectors": ["technology", "software", "ai", "hardware", "life-sciences"],
+    "stage": ["scaleup", "sme"],
+    "province": ["national"],
+    "keywords": ["debt financing", "growth capital", "working capital", "term loan", "non-dilutive"],
+    "applicationUrl": "https://www.bdc.ca/en/financing/business-loans/technology-financing",
+    "notes": "This is repayable financing, not a grant; underwriting focuses on cash flow and growth trajectory."
+  },
+  {
+    "id": "scale-ai-supercluster",
+    "name": "Scale AI (Global Innovation Cluster)",
+    "nameKo": "Scale AI 글로벌 혁신 클러스터",
+    "agency": "Scale AI / Innovation, Science and Economic Development Canada (ISED)",
+    "type": "contribution",
+    "description": "Co-investment in AI-driven supply chain and industrial projects, connecting companies into a collaborative cluster of industry, academic, and startup partners to de-risk and accelerate AI adoption.",
+    "fundingRange": { "min": 100000, "max": 5000000, "currency": "CAD", "note": "Cost-shared, typically covering up to 40-50% of eligible project costs depending on company size." },
+    "eligibility": [
+      "Canadian organization (startup, SME, or large enterprise) with an AI-enabled project",
+      "Project involves collaboration with at least one other cluster member (industry or academic)",
+      "Clear supply chain, productivity, or commercialization benefit"
+    ],
+    "sectors": ["ai", "technology", "manufacturing", "logistics", "software"],
+    "stage": ["startup", "sme", "scaleup"],
+    "province": ["national"],
+    "keywords": ["artificial intelligence", "supply chain", "cluster", "collaboration", "co-investment"],
+    "applicationUrl": "https://www.scaleai.ca/",
+    "notes": "Strongest fit for AI product/service companies; requires identifying or being matched with a collaborating partner organization."
+  },
+  {
+    "id": "regional-development-agency",
+    "name": "Regional Development Agency Business Scale-Up & Productivity (varies by region)",
+    "nameKo": "지역개발기구(RDA) 사업 확장·생산성 지원 프로그램",
+    "agency": "Regional Development Agencies (e.g., FedDev Ontario, PacifiCan, PrairiesCan, CanNor, ACOA, CED)",
+    "type": "contribution",
+    "description": "Repayable or non-repayable contributions supporting SME growth, productivity improvements, and commercialization, delivered through Canada's regional development agencies which vary by province/territory.",
+    "fundingRange": { "min": 50000, "max": 10000000, "currency": "CAD", "note": "Funding envelopes and repayment terms differ significantly by region and agency." },
+    "eligibility": [
+      "Incorporated SME operating in the relevant region",
+      "Growth-oriented project (scale-up, productivity, or commercialization)",
+      "Region-specific criteria administered by the local development agency"
+    ],
+    "sectors": ["technology", "manufacturing", "cleantech", "tourism", "agriculture", "software"],
+    "stage": ["sme", "scaleup"],
+    "province": ["ontario", "british-columbia", "alberta", "saskatchewan", "manitoba", "atlantic", "quebec", "territories"],
+    "keywords": ["regional growth", "productivity", "scale-up", "regional development agency"],
+    "applicationUrl": "https://www.canada.ca/en/services/business/grants/results.html",
+    "notes": "Company's home province/territory determines the specific administering agency and program name; confirm the correct regional program before applying."
+  }
+]

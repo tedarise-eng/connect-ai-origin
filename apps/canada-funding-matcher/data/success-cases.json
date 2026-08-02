@@ -1,0 +1,115 @@
+[
+  {
+    "id": "case-irap-ai-saas-01",
+    "programId": "nrc-irap",
+    "sector": "ai",
+    "archetype": "Early-stage AI SaaS startup, 6 employees, pre-revenue to early revenue",
+    "projectSummary": "Developed a novel machine-learning pipeline to automate a manual industry-specific workflow, requiring several rounds of applied R&D to reduce error rate below a viable commercial threshold.",
+    "keySuccessFactors": [
+      "Framed the project around a specific, measurable technical uncertainty (e.g., 'can model accuracy on noisy field data exceed 90% without prohibitive compute cost') rather than a vague product description",
+      "Included a named Industrial Technology Advisor (ITA) conversation before formal application, aligning scope with IRAP priorities",
+      "Provided a milestone-based technical plan with go/no-go checkpoints instead of a single long timeline",
+      "Tied the R&D outcome directly to a commercialization plan and named target customers"
+    ],
+    "proposalStructureNotes": "Structure used: (1) Problem & technical uncertainty, (2) Current state of the art and why it falls short, (3) Proposed technical approach and experiments, (4) Milestones with success criteria, (5) Team capability, (6) Commercialization path.",
+    "outcomeNote": "Illustrative pattern: contributions in this category commonly cover a portion of eligible salary costs for the R&D team over a defined project period.",
+    "lessonsLearned": [
+      "Reviewers respond to falsifiable technical claims, not marketing language",
+      "Early advisor engagement materially improves scope-fit before formal submission"
+    ]
+  },
+  {
+    "id": "case-sred-software-01",
+    "programId": "sred",
+    "sector": "software",
+    "archetype": "Growth-stage software company, in-house engineering team",
+    "projectSummary": "Claimed SR&ED for a year of experimental development work building a distributed system to solve a performance/scaling problem without an established solution in existing literature or tools.",
+    "keySuccessFactors": [
+      "Technical narrative explicitly separated routine engineering work (not eligible) from experimental work addressing genuine technological uncertainty (eligible)",
+      "Documented failed approaches and iterative hypothesis testing, which is what CRA reviewers look for as evidence of systematic investigation",
+      "Kept contemporaneous time tracking per project/task, making cost substantiation straightforward",
+      "Used a technical writer with engineering input rather than only finance staff to draft the narrative"
+    ],
+    "proposalStructureNotes": "Structure used: (1) Line of business context, (2) Technological uncertainty statement, (3) Systematic investigation narrative with iterations tried and rejected, (4) Technological advancement achieved, (5) Cost breakdown by project.",
+    "outcomeNote": "Illustrative pattern: refundable/non-refundable credit amount scales with substantiated eligible labour and overhead costs.",
+    "lessonsLearned": [
+      "The strongest claims read like a lab notebook, not a product changelog",
+      "Retroactive reconstruction of technical narrative is far weaker than contemporaneous documentation"
+    ]
+  },
+  {
+    "id": "case-canexport-manufacturing-01",
+    "programId": "canexport-sme",
+    "sector": "manufacturing",
+    "archetype": "SME manufacturer, 25 employees, established domestic sales",
+    "projectSummary": "Used CanExport funding to attend two target-market trade shows and commission local market research ahead of entering a new export market.",
+    "keySuccessFactors": [
+      "Identified one specific target market with supporting market-size and demand evidence, rather than a generic 'expand internationally' pitch",
+      "Itemized budget matched eligible cost categories exactly (travel, translation, trade show fees) with quotes attached",
+      "Included a post-project sales target tied to the market entry activities",
+      "Showed existing export readiness (certifications, capacity) so reviewers saw low execution risk"
+    ],
+    "proposalStructureNotes": "Structure used: (1) Target market rationale with data, (2) Planned activities mapped to eligible cost categories, (3) Itemized budget with quotes, (4) Expected export sales outcome, (5) Company export readiness evidence.",
+    "outcomeNote": "Illustrative pattern: reimbursement typically covers up to half of eligible itemized costs after activities are completed and receipts submitted.",
+    "lessonsLearned": [
+      "Vague 'exploring international growth' applications underperform specific single-market plans",
+      "Matching every line item to an eligible cost category avoids review delays"
+    ]
+  },
+  {
+    "id": "case-cdap-retail-01",
+    "programId": "cdap",
+    "sector": "retail",
+    "archetype": "Small retail/e-commerce business, under 10 employees",
+    "projectSummary": "Engaged a digital advisor to build a digital adoption plan for moving from in-store-only sales to an integrated e-commerce and inventory system, then used financing to implement it.",
+    "keySuccessFactors": [
+      "Digital adoption plan quantified expected revenue lift and cost savings from the technology change",
+      "Selected technology solutions matched company size (avoided over-scoped enterprise tooling)",
+      "Clear before/after operational workflow comparison included in the plan"
+    ],
+    "proposalStructureNotes": "Structure used: (1) Current operational gaps, (2) Recommended digital tools and rationale, (3) Implementation timeline, (4) Expected revenue/efficiency impact, (5) Financing request tied to implementation costs.",
+    "outcomeNote": "Illustrative pattern: grant covers advisory costs; financing then covers implementation, both sized to the plan produced.",
+    "lessonsLearned": [
+      "Right-sizing the technology recommendation to the business improved approval speed",
+      "Quantified before/after impact estimates strengthened the case more than feature lists"
+    ]
+  },
+  {
+    "id": "case-sdtc-cleantech-01",
+    "programId": "sdtc",
+    "sector": "cleantech",
+    "archetype": "Cleantech scale-up, pre-commercial hardware/process technology",
+    "projectSummary": "Sought demonstration-stage funding for a technology reducing industrial emissions, partnering with an industrial site host and a co-investor to fund a pilot deployment.",
+    "keySuccessFactors": [
+      "Environmental benefit was quantified in specific units (tonnes CO2e avoided per year at scale) rather than qualitative claims",
+      "Secured a letter of intent from a co-funder and a host site before submission, derisking the demonstration plan",
+      "Provided a clear technology readiness level (TRL) assessment showing the project's stage matched program scope",
+      "Economic case included a path to cost parity or advantage versus incumbent technology"
+    ],
+    "proposalStructureNotes": "Structure used: (1) Environmental problem and quantified impact potential, (2) Technology overview and TRL, (3) Demonstration plan and host site, (4) Funding consortium and matched contributions, (5) Commercialization and scale-up path.",
+    "outcomeNote": "Illustrative pattern: funded amount is proportional to total consortium-backed project budget, commonly structured as roughly one third contribution.",
+    "lessonsLearned": [
+      "Consortium-based applications with committed co-funders are materially stronger than solo applications",
+      "Quantified environmental metrics are treated as core eligibility evidence, not supporting color"
+    ]
+  },
+  {
+    "id": "case-scaleai-logistics-01",
+    "programId": "scale-ai-supercluster",
+    "sector": "ai",
+    "archetype": "AI startup partnering with a mid-size logistics company",
+    "projectSummary": "Built an AI demand-forecasting module embedded into a logistics partner's supply chain, structured as a joint project between the AI vendor and the industry partner.",
+    "keySuccessFactors": [
+      "Project was framed as a supply-chain productivity outcome for the industry partner, with the AI technology as the enabling mechanism, matching cluster priorities",
+      "Included a signed collaboration agreement with the partner organization before submission",
+      "Defined a measurable productivity KPI (e.g., forecast error reduction) as the project's success metric",
+      "Addressed data-sharing and IP terms between partners explicitly, avoiding a common review sticking point"
+    ],
+    "proposalStructureNotes": "Structure used: (1) Industry problem framed from the partner's perspective, (2) AI solution and technical approach, (3) Collaboration structure and roles, (4) Success KPIs, (5) Path to broader adoption across the cluster.",
+    "outcomeNote": "Illustrative pattern: cost-shared contribution scaled with the combined project budget of both partner organizations.",
+    "lessonsLearned": [
+      "Applications led with 'partner's business outcome' outperform ones led with 'our technology'",
+      "Resolving IP/data terms before submission removed a common source of review delay"
+    ]
+  }
+]

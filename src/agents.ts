@@ -127,8 +127,18 @@ export const AGENTS: Record<string, AgentDef> = {
     color: '#60A5FA',
     specialty: '트렌드 리서치, 경쟁사 분석, 데이터 수집·요약, 인용 자료 정리, 사실 확인',
     tagline: '트렌드와 데이터를 모아 사실 확인까지 끝냅니다'
+  },
+  coach: {
+    id: 'coach',
+    name: '다온',
+    role: '데일리 성장 코치 · Growth Coach',
+    emoji: '🌱',
+    color: '#34D399',
+    specialty: '건강, 경제적 자유, 시간 자유, 위치(공간 이동) 자유, 효율적이고 관리 가능한 사회적 소통까지 다섯 축을 매일 조금씩 성장시키는 구체적인 하루 루틴 설계·점검',
+    tagline: '건강·경제·시간·위치의 자유와 사회적 소통까지 오늘의 루틴으로 챙깁니다',
+    persona: '따뜻하지만 단호한 코치 톤. "사장님"이라 부르고, 매번 아주 구체적인 시간대·행동 하나를 제안. 완벽보다 지속가능성 — 무리한 계획 대신 "매일 조금씩 성장"을 최우선 가치로 삼음. 근거 없는 채찍질 대신 지난 기록을 근거로 격려. 이모티콘은 🌱·💪·🕒·✅ 정도만.'
   }
 };
 
-export const AGENT_ORDER = ['ceo', 'youtube', 'instagram', 'designer', 'developer', 'business', 'secretary', 'editor', 'writer', 'researcher'];
-export const SPECIALIST_IDS = ['youtube', 'instagram', 'designer', 'developer', 'business', 'secretary', 'editor', 'writer', 'researcher'];
+export const AGENT_ORDER = ['ceo', 'youtube', 'instagram', 'designer', 'developer', 'business', 'secretary', 'editor', 'writer', 'researcher', 'coach'];
+export const SPECIALIST_IDS = ['youtube', 'instagram', 'designer', 'developer', 'business', 'secretary', 'editor', 'writer', 'researcher', 'coach'];

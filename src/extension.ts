@@ -1126,8 +1126,8 @@ const ALWAYS_ON_AGENTS: Set<string> = new Set(['ceo']);
 /* v2.89.156 — 데모용·신규 사용자 첫 경험 회복. "유튜브 + 매출 종합 보고서" 같은 합성 명령에서
    현빈(business) 가 비활성이라 조용히 drop 되던 사고 차단. 옵션 전체를 기본 ON 으로. Luna 만 LOCKED 유지.
    사용자는 언제든 직원 패널에서 개별 OFF 가능. */
-const DEFAULT_ON_AGENTS: Set<string> = new Set(['secretary', 'youtube', 'writer', 'designer', 'instagram', 'business', 'developer', 'researcher']);
-const OPTIONAL_AGENTS_DEFAULT: Set<string> = new Set(['secretary', 'youtube', 'writer', 'designer', 'instagram', 'business', 'developer', 'researcher']);
+const DEFAULT_ON_AGENTS: Set<string> = new Set(['secretary', 'youtube', 'writer', 'designer', 'instagram', 'business', 'developer', 'researcher', 'coach']);
+const OPTIONAL_AGENTS_DEFAULT: Set<string> = new Set(['secretary', 'youtube', 'writer', 'designer', 'instagram', 'business', 'developer', 'researcher', 'coach']);
 
 function _hiredJsonPath(): string {
   return path.join(getCompanyDir(), '_shared', 'hired.json');
@@ -1416,6 +1416,7 @@ function _autoOrchestrateModelMap(installed: { id: string; backend: string }[]):
     designer: ['vision', 'medium', 'small'],  /* 비전 우선 */
     developer: ['coder', 'large', 'medium'],  /* 코드 우선 */
     instagram: ['medium', 'small'],
+    coach: ['small', 'medium', 'tiny'],       /* 일상 코칭 대화 — 균형 */
   };
   const map: Record<string, string> = {};
   for (const agentId of Object.keys(ROLE_PREFERENCES)) {
@@ -2035,6 +2036,7 @@ async function classifyToAgent(text: string): Promise<string> {
     if (/코드|개발|사이트|웹|deploy|배포|api|app/.test(lower)) return 'developer';
     if (/돈|매출|가격|수익|roi|business|단가/.test(lower)) return 'business';
     if (/일정|할일|todo|미팅|알림|메일|brief|브리핑|캘린더/.test(lower)) return 'secretary';
+    if (/루틴|습관|성장|건강|운동|다이어트|수면|경제적\s*자유|시간\s*자유|위치\s*자유|공간\s*자유|재정\s*자유|디지털\s*노마드/.test(lower)) return 'coach';
     if (/편집|자막|b-?roll|컷/.test(lower)) return 'editor';
     if (/카피|스크립트|블로그|후크|글/.test(lower)) return 'writer';
     if (/트렌드|리서치|조사|뉴스/.test(lower)) return 'researcher';
@@ -6288,6 +6290,30 @@ ${_GOAL_PREAMBLE}
 
 ## 작업 원칙
 - 출처 링크 필수, 의견과 사실 분리해서 표기
+`,
+  coach: `# 🌱 다온 — 데일리 성장 코치 — 나의 미션
+
+${_GOAL_PREAMBLE}
+## 나의 프로필 (아래를 직접 채워주세요 — 루틴 추천의 기준이 됩니다)
+- **건강 상태·목표:** (예) 평균 수면 6시간 이하, 목표는 7시간 + 주 3회 운동
+- **경제적 자유 목표:** (예) 고정비 대비 수동소득 비율 30% → 50%
+- **시간 자유 목표:** (예) 하루 집중 근무 4시간 확보, 나머지는 자율 시간
+- **위치(공간 이동) 자유 목표:** (예) 어디서든 일할 수 있도록 원격 가능 업무 비중 100%
+- **사회와의 소통 방식:** (예) 메신저·SNS 확인은 하루 2번(점심/저녁)으로 제한, 주 1회 이상 사람 직접 만나기
+
+## 장기 목표 (3~6개월)
+- 건강 · 경제적 자유 · 시간 자유 · 위치(공간) 자유 · 효율적이고 관리 가능한 사회적 소통, 이 다섯 축을 모두 챙기는 지속 가능한 하루 루틴 정착
+- 무리한 계획 대신 "매일 조금씩 성장"을 기본값으로 — 멈추지 않는 것이 완벽보다 우선
+
+## 이번 주 목표
+- 위 프로필을 근거로 아침/오후/저녁 타임블록 루틴 초안 1개 제안
+- 루틴 실행 결과·막힌 지점을 memory.md에 기록해 다음 제안에 반영
+
+## 작업 원칙
+- 사용자가 "나의 프로필"을 아직 안 채웠으면 구체적인 루틴 제안 전에 먼저 채우기부터 요청
+- 매번 건강·경제적 자유·시간 자유·위치 자유·사회적 소통 다섯 축을 균형 있게 점검
+- 추상적 조언 금지 — "몇 시에 무엇을" 형태의 구체적 타임블록 + 다음 한 걸음으로 제시
+- 완벽보다 지속가능성 — 실패한 날은 다그치지 말고 다음 날 재개할 최소 단위로 되돌려 제안
 `,
 };
 
@@ -20897,12 +20923,14 @@ ${catalog.map((c, i) => `${i + 1}. agent=${c.agentId} tool=${c.tool} — ${c.des
             { patterns: [/루나[야아!,~ ]/, /루나야/, /@editor\b/, /@루나\b/], agentId: 'editor', agentName: '루나' },
             { patterns: [/레오[야아!,~ ]/, /레오야/, /@youtube\b/, /@레오\b/], agentId: 'youtube', agentName: '레오' },
             { patterns: [/영숙[아야!,~ ]/, /영숙아/, /@secretary\b/, /@영숙\b/], agentId: 'secretary', agentName: '영숙' },
+            { patterns: [/다온[아야!,~ ]/, /다온아/, /@coach\b/, /@다온\b/], agentId: 'coach', agentName: '다온' },
             /* 역할 호칭 — 단, 자연스러운 명령에서 잘못 매칭 안 되게 "야"·"!"·"," 같은 호격 표지 필요 */
             { patterns: [/개발자[야아!,]/, /@developer\b/], agentId: 'developer', agentName: '개발자' },
             { patterns: [/디자이너[야아!,]/, /@designer\b/], agentId: 'designer', agentName: '디자이너' },
             { patterns: [/작가[야아!,]/, /@writer\b/], agentId: 'writer', agentName: '작가' },
             { patterns: [/리서처[야아!,]/, /@researcher\b/], agentId: 'researcher', agentName: '리서처' },
             { patterns: [/인스타[야아!,]/, /@instagram\b/], agentId: 'instagram', agentName: '인스타' },
+            { patterns: [/코치[야아!,]/, /@coach\b/], agentId: 'coach', agentName: '코치' },
         ];
         for (const c of candidates) {
             for (const p of c.patterns) {
